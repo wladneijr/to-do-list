@@ -1,0 +1,177 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-primaria: #3E4E50;
+    --cor-secundaria: #FACFAD;
+    --cor-terciaria: #EBEBEB;
+    --cor-quartenaria: #35281D;
+    --cor-hover: #FFD54F;
+}
+
+body {
+    background-color: var(--cor-terciaria);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+@font-face {
+    font-family: 'MinhaFonte';
+    src: url('blona/BLONA.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* HEADER E MENU */
+header {
+    margin-bottom: 20px;
+}
+
+nav {
+    background-color: var(--cor-primaria);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+nav ul#lista {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+}
+
+nav ul#lista li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul#lista li a:hover {
+    color: var(--cor-hover);
+}
+
+/* MAIN */
+main {
+    flex-grow: 1;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+}
+
+h1 {
+    font-family: 'MinhaFonte';
+    font-size: 100px;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    color: var(--cor-quartenaria);
+}
+
+section {
+    background-color: var(--cor-quartenaria);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px rgba(57, 73, 171, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input#txtinput {
+    height: 40px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 0 10px;
+    font-size: 1rem;
+}
+
+input#txtinput:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 5px rgba(62,78,80,0.5);
+}
+
+#addBtn {
+    background-color: var(--cor-secundaria);
+    border-radius: 10px;
+    height: 40px;
+    width: 120px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#addBtn:hover {
+    background-color: #f8b75c;
+    transform: scale(1.05);
+}
+
+h3 {
+    text-align: center;
+    color: var(--cor-quartenaria);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--cor-quartenaria);
+    padding-bottom: 5px;
+}
+
+/* LISTA DE TAREFAS */
+#taskList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-card {
+    background-color: var(--cor-terciaria);
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+}
+
+.task-card.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #ff4d4f;
+    transition: transform 0.2s ease;
+}
+
+.delete-btn:hover {
+    transform: scale(1.2);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+}
